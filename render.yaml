@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: hexon-key-system
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: BASE_URL
+        value: https://hexon-key-system.onrender.com  # change to your actual render URL
